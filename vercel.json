@@ -3,8 +3,7 @@
   "builds": [
     {
       "src": "backend/server.js",
-      "use": "@vercel/node",
-      "config": { "maxLambdaSize": "50mb" }
+      "use": "@vercel/node"
     },
     {
       "src": "frontend/package.json",
@@ -20,15 +19,12 @@
       "destination": "/backend/server.js"
     },
     {
-      "source": "/socket.io/(.*)",
+      "source": "/socket.This is fantastic. You have done everything perfectly, and you've run into theio/(.*)",
       "destination": "/backend/server.js"
     },
     {
       "source": "/(.*)",
       "destination": "/frontend/index.html"
     }
-  ],
-  "engines": {
-    "node": "20.x"
-  }
+  ]
 }

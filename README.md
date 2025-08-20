@@ -1,4 +1,4 @@
-# Kanban Pro (Trello/Asana-like)
+# Kanban Pro
 
 A full-stack project management app with:
 - Auth (JWT)

@@ -1,16 +1,13 @@
 {
-  "name": "kanban-pro-monorepo",
+  "name": "kanban-pro",
   "version": "1.0.0",
-  "private": true,
+  "description": "Professional Kanban Board Application",
+  "license": "MIT",
   "scripts": {
-    "build": "cd frontend && npm install && npm run build",
-    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && yarn install && yarn build",
     "start": "cd backend && npm start"
   },
   "engines": {
     "node": ">=18.0.0"
-  },
-  "devDependencies": {
-    "concurrently": "^8.2.2"
   }
 }
